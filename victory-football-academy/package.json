@@ -1,0 +1,16 @@
+{
+  "name": "victory-football-academy",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --configLoader native --host 127.0.0.1 --port 5173",
+    "build": "vite build --configLoader native",
+    "preview": "vite preview --host 127.0.0.1 --port 4173"
+  },
+  "dependencies": {
+    "react": "https://registry.npmjs.org/react/-/react-19.2.6.tgz",
+    "react-dom": "https://registry.npmjs.org/react-dom/-/react-dom-19.2.6.tgz",
+    "vite": "https://registry.npmjs.org/vite/-/vite-8.0.11.tgz"
+  }
+}

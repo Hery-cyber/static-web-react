@@ -1,0 +1,29 @@
+.footer {
+  margin-top: 72px;
+  padding: 40px max(16px, calc((100vw - 1120px) / 2));
+  background: #172018;
+  color: #fff;
+}
+
+.footer h3 {
+  margin: 0 0 8px;
+}
+
+.footer p {
+  max-width: 600px;
+  color: #dce5d9;
+}
+
+.footer-contact {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+  color: #fff3cf;
+  font-weight: 700;
+}
+
+.copyright {
+  margin: 24px 0 0;
+  font-size: 0.9rem;
+}
